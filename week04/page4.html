@@ -39,7 +39,7 @@
     </select>
 </form>
 </fieldset>
-        <form action="/action_page.php">
+        <form action="https://httpbin.org/post" method="post" novalidate>
   <fieldset>
     <legend>Section 2: Account Security & Plan Selection:</legend>
     <label for="uname">Preferred Username *</label>
@@ -47,12 +47,13 @@
     <label for="pword">Account Password (Min 8 chars) *</label>
     <input type="password" id="pword" name="pword"><br>
     <label for="membership">Select Membership Tier *</label><br>
-    <label><input type="radio" name="membership" value="Community"> Community Tier Free forever. Public forums & guides.</label><br>
-    <label><input type="radio" name="membership" value="Pro"> Pro Tier ($12/mo) Workshop recordings & code reviews.</label><br>
-    <label><input type="radio" name="membership" value="Enterprise"> Enterprise ($49/mo) 1-on-1 mentorship & team support.</label>
+    <label><input type="radio" name="membership" value="community"> Community Tier Free forever. Public forums & guides.</label><br>
+    <label><input type="radio" name="membership" value="pro"> Pro Tier ($12/mo) Workshop recordings & code reviews.</label><br>
+    <label><input type="radio" name="membership" value="enterprise"> Enterprise ($49/mo) 1-on-1 mentorship & team support.</label>
+    <p id="annual-cost-message"></p>
   </fieldset>
 </form>
-<form action="/action_page.php">
+<form action="https://httpbin.org/post" method="post" novalidate>
   <fieldset>
     <legend>Section 3: Communication Preferences & Legal Terms:</legend>
      <label for="Role">Primary Occuption / Professional Role:</label>
