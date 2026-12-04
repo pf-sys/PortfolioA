@@ -20,7 +20,7 @@
     </header>
     <main>
         <h2>Create Your Account</h2>
-        <form action="https://httpbin.org/post" method="post" novalidate>
+        <form id="registration-form" action="https://httpbin.org/post" method="post" novalidate>
           <div id="error-container"></div>
   
   <fieldset>
@@ -48,14 +48,11 @@
     <label for="password">Account Password (Min 8 chars) *</label>
     <div class="wrapper">
       <div class="form_container">
-        <form action="#">
-          </div>
           <input type="password" id="password" name="password" placeholder="Password">
           <div>
             <input type="checkbox" id="show-password" name="show-password">
             <label for="show-password">Show Password</label>
           </div>
-        </form>
       </div>
     </div>
     <label for="membership">Select Membership Tier *</label><br>
@@ -71,7 +68,9 @@
     <select name="Role" id="Role">
       <option value="Full-time Student">Full-time Student</option>
       <option value="Part-time Student">Part-time Student</option>
-      Subscriptions & Email Updates
+    </select>
+    <br>
+    <label for="subscriptions">Subscriptions & Email Updates</label><br>
       <input type="checkbox" id="weekly" name="weekly" value="Weekly">
       <label for="weekly"> Weekly Technical Newsletter (Curated HTML/CSS articles)</label>
       <input type="checkbox" id="live web" name="live web" value="live web">
@@ -89,12 +88,10 @@
       </div>
       <input type="checkbox" id="consent" name="consent" value="Consent">
       <label for="consent"> I have read and agree to the <a href="/terms">Terms of Service</a> and Privacy Policy *</label>
-    </select>
   </fieldset>
-</form>
-
 <button type="submit"> Submit Account Application</button> 
-<button type="clear"> Clear Form Entries</button>
+<button type="reset"> Clear Form Entries</button>
+</form>
 
 <br><a href="page1.html"> Return to Home Landing Page (Page 1)</a> Step 4 of 4
     </main>

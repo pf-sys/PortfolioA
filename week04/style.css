@@ -53,3 +53,24 @@ footer {
     width: 300;
     outline: none;
 }
+
+.error-message {
+    background-color: #ffe6e6;
+    border: 1px solid #cc0000;
+    color: #990000;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.error-message h3 {
+    margin-top: 0;
+}
+
+.error-message ul {
+    margin-bottom: 0;
+}
+
+.error-message li {
+    margin-bottom: 5px;
+}
