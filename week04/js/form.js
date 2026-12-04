@@ -25,3 +25,14 @@ showPassword.addEventListener("click", () => {
 });
 
 //!-- task 3
+const textEl = document.getElementById("comments");
+const totalCounter = document.getElementById("total-counter");
+const remainingCounter = document.getElementById("remaining-counter");
+
+textEl.addEventListener("input", () => {
+    const total = textEl.value.length;
+    const remaining = 100 - total;
+
+    totalCounter.textContent = total;
+    remainingCounter.textContent = remaining;
+});
