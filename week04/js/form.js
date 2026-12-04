@@ -1,3 +1,4 @@
+//!-- task 1
 const annualCosts = {
     community: 0,
     pro: 144,
@@ -13,3 +14,14 @@ membershipRadios.forEach(radio => {
         costMessage.textContent = `Annual equivalent cost: \$${cost}/year`;
     });
 });
+
+//!-- task 2 
+const showPassword = document.getElementById('show-password');
+const passwordField = document.getElementById('password');
+
+showPassword.addEventListener("click", () => {
+    const type = passwordField.type === "password" ? "text" : "password";
+    passwordField.setAttribute("type", type);
+});
+
+//!-- task 3
